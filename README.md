@@ -17,7 +17,18 @@ GymJam turns training into a game you play with a partner: you level up, unlock 
 
 ## Screenshots
 
-_Coming soon._
+_Design mockups of the planned screens. The app is still being built, so the finished version may look different._
+
+<p align="center">
+  <img src="screenshots/home.png" width="240" alt="Home: level ring, gym check-in, Jam duel and weekly quests">
+  <img src="screenshots/workout.png" width="240" alt="Workout logging with sets, XP and a new PR">
+  <img src="screenshots/level-up.png" width="240" alt="Level-up screen with unlocked rewards">
+</p>
+<p align="center">
+  <img src="screenshots/trophies.png" width="240" alt="Tiered achievements by rarity">
+  <img src="screenshots/jam.png" width="240" alt="Jam mode: weekly duel, shared streak and partner feed">
+  <img src="screenshots/run.png" width="240" alt="Run summary with animated route and splits">
+</p>
 
 ## Tech
 
