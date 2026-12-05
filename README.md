@@ -1,6 +1,6 @@
 # GymJam
 
-A gamified gym tracker for Android, built with Expo (React Native).
+A gamified gym tracker for Android and iOS, built with Expo (React Native).
 
 GymJam turns training into a game you play with a partner: you level up, unlock tiered achievements, and keep shared streaks with a training buddy.
 
@@ -21,7 +21,7 @@ _Coming soon._
 
 ## Tech
 
-- Expo / React Native (Android first)
+- Expo / React Native (Android and iOS)
 - Samsung Health and Garmin integrations (in progress)
 
 ## Roadmap
